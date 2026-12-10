@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "freecam",
+  "version": "${version}",
+  "name": "Freecam",
+  "description": "Press F4 to detach the camera and fly through terrain.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.freecam.FreecamClient"] },
+  "mixins": ["freecam.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
